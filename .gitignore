@@ -1,0 +1,13 @@
+# Local configuration (contains credentials)
+.env
+.env.tmp
+config.bin
+
+# Build output
+bin/
+obj/
+*.exe
+*.pdb
+*.user
+*.suo
+.vs/
